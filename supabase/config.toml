@@ -1,0 +1,70 @@
+project_id = "blfetkgsigmvzutvjyju"
+
+[functions.generate-content]
+verify_jwt = true
+
+[functions.generate-topics]
+verify_jwt = true
+
+[functions.post-to-social]
+verify_jwt = true
+
+[functions.social-auth-callback]
+verify_jwt = false
+
+[functions.smart-content-generator]
+verify_jwt = true
+
+[functions.process-scheduled-posts]
+verify_jwt = false
+
+[functions.execute-power-up]
+verify_jwt = true
+
+[functions.stream-content-generator]
+verify_jwt = true
+
+[functions.analyze-media]
+verify_jwt = true
+
+[functions.remix-image]
+verify_jwt = true
+
+[functions.canva-auth-callback]
+verify_jwt = false
+
+[functions.send-subscription-email]
+verify_jwt = true
+
+[functions.send-invoice-email]
+verify_jwt = true
+
+[functions.canva-designs]
+verify_jwt = true
+
+[functions.generate-oauth-state]
+verify_jwt = true
+
+[functions.convert-video]
+verify_jwt = true
+
+[functions.market-research]
+verify_jwt = true
+
+[functions.seed-user-media]
+verify_jwt = false
+
+[functions.generate-ai-reel]
+verify_jwt = true
+
+[functions.generate-scene-captions]
+verify_jwt = true
+
+[functions.edit-image]
+verify_jwt = true
+
+[functions.extract-branding]
+verify_jwt = false
+
+[functions.report-failed-reel]
+verify_jwt = true
