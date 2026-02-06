@@ -19,6 +19,21 @@ npm install
 npm run dev
 ```
 
+## Run
+
+Common local commands:
+
+```bash
+# Start development server
+npm run dev
+
+# Create production build
+npm run build
+
+# Preview production build locally
+npm run preview
+```
+
 ## Project Structure
 
 ```
